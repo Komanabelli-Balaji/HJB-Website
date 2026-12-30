@@ -147,7 +147,7 @@ h1{
     justify-content: space-around;
 }
 
-.warden-message h1{
+.warden-message h2{
     margin-block-start: 30px;
     font-size: 22px;
     line-height: 24px;
@@ -234,7 +234,7 @@ h1{
         flex-direction: column;
         
     }
-    .warden-message h1{
+    .warden-message h2{
         margin-block-start: 1.5vw;
         margin-block-end: 2.5vw;
         font-size: 2.6vw;
